@@ -14,6 +14,26 @@
         android:layout_height="wrap_content"
         android:text="Nuevo Reporte" />
 
+    <Button
+        android:id="@+id/btnSincronizar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sincronizar API"/>
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cerrar sesión"
+        android:layout_gravity="center"/>
+
+    <TextView
+        android:id="@+id/tvConexion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🟢 Conectado"
+        android:textSize="18sp"/>
+
     <TextView
         android:id="@+id/tvVacio"
         android:layout_width="wrap_content"
